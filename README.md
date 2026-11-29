@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Rajesh Chalasani
 
-<!--
-**rchalasani93/rchalasani93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java full stack developer with 8+ years building enterprise web applications. Currently at CGI, previously Principal Software Developer at Fidelity Investments.
 
-Here are some ideas to get you started:
+Back end: Java, Spring Boot, Quarkus, microservices, REST, Kafka, Node.js, Python
+Front end: Angular, React, TypeScript, RxJS
+Cloud and delivery: AWS, Terraform, Docker, Kubernetes, Jenkins, GitHub Actions
+Data and testing: Oracle, DB2, PostgreSQL, MySQL, JUnit, Mockito, Jest, Selenium
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio: https://rchalasani93.github.io/portfolio/
+
+Side projects
+All Media Downloader: website and Chrome extension that downloads every photo from a social media profile, or a single post
+Elite Redux Save Editor: save file editor for the Elite Redux Pokémon ROM hack
+pokeemerald-expansion: my build of the Pokémon Emerald decompilation, the base for my ROM hack ideas
+portfolio: this site, plain HTML, CSS and JavaScript deployed with GitHub Actions
