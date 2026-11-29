@@ -1,34 +1,56 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="500" viewBox="0 0 985 500" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" role="img" aria-label="Rajesh Chalasani, Java Full Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" role="img" aria-label="Rajesh Chalasani, Java Full Stack Developer">
 <style>
 text, tspan { white-space: pre; } .k { fill: #9a6a12; } .v { fill: #2b2b28; } .d { fill: #b3ad9f; } .h { fill: #9a6a12; font-weight: bold; }
 </style>
-<rect x="0.5" y="0.5" width="984" height="499" rx="6" fill="#f6f3ec" stroke="#ddd6c8"/>
-<text fill="#6d685e">
-<tspan x="16" y="30"></tspan>
-<tspan x="16" y="50">             .;!jtkmmktl!;.</tspan>
-<tspan x="16" y="70">          ,!kN@@NMmkkmMN@@Nk|,</tspan>
-<tspan x="16" y="90">        :rN@Hl`,        ,`lH@@t;</tspan>
-<tspan x="16" y="110">      .l@@f'  .:;;::::;;:.  ;t@@l.</tspan>
-<tspan x="16" y="130">     ;M@m; .;;:.        .,;;. ;k@H'</tspan>
-<tspan x="16" y="150">    '%@l  ';.              .;'  j@N`</tspan>
-<tspan x="16" y="170">   :%@i  ;                    ;. i@N;</tspan>
-<tspan x="16" y="190">   m@t `r|!|||i^;       ;|jji|`!. r@M</tspan>
-<tspan x="16" y="210">  ^@%, !!@@@^^l@@m:   `m@m^;'!M@i .%@!</tspan>
-<tspan x="16" y="230">  fNr :: NN%   r@@r  ^@@M     .Mi, lNk</tspan>
-<tspan x="16" y="250">  H@! ',,N@%, :MNH'  HNNj       ,' ^@%.</tspan>
-<tspan x="16" y="270"> .%@` `.,N@Nlf@Nl.  .%N@|        ` '@N,</tspan>
-<tspan x="16" y="290">  H@! ',,NN%.,k@Ni   m@Nl      .:' ^@%.</tspan>
-<tspan x="16" y="310">  fNr :: N@%  .M@@^  ;%@%,    !Ni, lNk</tspan>
-<tspan x="16" y="330">  ^@%, ilN@Nj` :HNNj; ,lHHl||rm!' .H@!</tspan>
-<tspan x="16" y="350">   m@t :i;::;,  .::;.    ;`^^; ', r@M</tspan>
-<tspan x="16" y="370">   :%@i .'.                   `, |@N;</tspan>
-<tspan x="16" y="390">    `N@j  ';.              .;'  i@N`</tspan>
-<tspan x="16" y="410">     'M@k; .;;,.        .,;;. :k@H'</tspan>
-<tspan x="16" y="430">      .l@@t;  .:;;::::;;:.  ;t@@r,</tspan>
-<tspan x="16" y="450">        ;t@@Hj'.        .'jM@@t;</tspan>
-<tspan x="16" y="470">          ,|k@@@%MkffkM%@@@m|,</tspan>
-<tspan x="16" y="490">             .'|lfmmMmfl|'.</tspan>
+<rect x="0.5" y="0.5" width="984" height="529" rx="6" fill="#f6f3ec" stroke="#ddd6c8"/>
+<text fill="#6d685e" font-size="9.6">
+<tspan x="20" y="21"></tspan>
+<tspan x="20" y="32"></tspan>
+<tspan x="20" y="43">                         ifkmMMMM%NNNm</tspan>
+<tspan x="20" y="54">                    jkmmkkkkkkmkffkmmH@%t</tspan>
+<tspan x="20" y="65">                 jfkfrlrljjjiiilllrftlr%@Hr</tspan>
+<tspan x="20" y="76">             |rftrjiillrtrrrrli!!!^^lj`^fMHHf</tspan>
+<tspan x="20" y="87">          lrtrlrjiijlllrrrrtrrtli!^;^^`;'ltkkkfkkj</tspan>
+<tspan x="20" y="98">        tftlli|^''';;::;'`!!||!|ji!^^;:;:|iffftlltkl</tspan>
+<tspan x="20" y="109">       Ml!|!^````'`^!i|!^':,:``:,;`;;':;,'j|jijrtrijr</tspan>
+<tspan x="20" y="120">     |rr``'''`^`'`^^!^^``';,...,,.,;,`;';'i|jlji!!jjij|</tspan>
+<tspan x="20" y="131">    tf|||ji!!!^!ijji|||^'';,,,,;:''``ili'::`itffli!'^^^i</tspan>
+<tspan x="20" y="142">  !fi|^|li!`;`!i|jjlrrlji^``ilttrfrfffHMf|,,,;|lftrj^';`j</tspan>
+<tspan x="20" y="153"> jr||!ii|;:;`^`!ijlrllliiirkHHHHHmMHHMMHMmt!,..:|frjj!;;`i</tspan>
+<tspan x="20" y="164"> kjji!|^;;^^`^!!!`!!!!|irmMMH%%%%HHHHHHHMmHk^,...'lr|!!':;|</tspan>
+<tspan x="20" y="175">lHf|^`'`^||^`';;:;;'^jrtmMMH%N%H%%%%%HHHMMMmj`:,',.!i^`!^;:l</tspan>
+<tspan x="20" y="186">ltijiji|i!`:,:,;,'^|ltfmMMMH%%%%%%%HH%HHMMHmt|`;;^,,'''`^`;;r</tspan>
+<tspan x="20" y="197">!t!!tji`;:.,:,:'^ijrtkmmMMMH%%%%%%%HHHHMHMMmf|`'::';;,:''';`ki</tspan>
+<tspan x="20" y="208">tj||`;`':,::,;`^iltkkMMMMHH%%%%NNNNNNN%%HHMMMl^::.,;`,,,;';:tt</tspan>
+<tspan x="20" y="219">rj':`^^``'::`|jrtmMHHHHH%%%NN@@N%MMmmkkMMMMMMmt`.,.,::,,:;:.!k</tspan>
+<tspan x="20" y="230">j`!|^`'',.;^!!!jtkkmMHHMHHMMfi`'`!|ilrtftlkMMmfl,.,,,:,,,'`:!%!</tspan>
+<tspan x="20" y="241">!:'^!;,.,,';;``';::'|rffkmjji!ijrtfftrtkmmkmMMkf!.,,,,::::'':m|</tspan>
+<tspan x="20" y="252">;,..:,:.!|^ilrtftj!!!`ittmmlijj^i|!|il|ilfmMMMmMr...,.,:;;;;;l|</tspan>
+<tspan x="20" y="263">l.,,,...ftj^'^j``!i|^i^fNN%tfr!|ftjltfjrfmHHMMMMH;.;',....,.;f</tspan>
+<tspan x="20" y="274">%'.;,..,MMtjllffrtrrrtlmN@%MMMktjllrrtkH%%H%HMMmHl.;it;.,,,,j</tspan>
+<tspan x="20" y="285">Mt..;:.'%HMMmlijjlrkMmmHNN%H%%NN%HHH%NN%%%%%HHHMHm:;!fl':,.^j</tspan>
+<tspan x="20" y="296">NM'.:'.^%MMHHHHHH%%%HMMH%NN%%HH%N@NNNNNNNNN%%%HMMM`;jkik:.'i</tspan>
+<tspan x="20" y="307">fljr.;,'%MH%%%%%%%%Hfmm%NNN%H%%Mkm%NN%%N%%N%%%HMMM^:frfk.ij</tspan>
+<tspan x="20" y="318">      ..M%HHHH%HHHflm@N%%NNNNNHMfrijkHHHHHMMMMMmHf'jkm@M`t</tspan>
+<tspan x="20" y="329">       .lNmMMMHHmllttjlrkmMmtl|tH%Ht!ifkmmkkffkkmf`t%Nf;|r</tspan>
+<tspan x="20" y="340">       r,mttkkkfrlrml^;:;`i```^lljrl|'^ilrffjtktlr|;;;;`^fj</tspan>
+<tspan x="20" y="351">        `'rijljir'`^;:,::,i';';``|!::;,iftkj^fl!lil:.';`|irl</tspan>
+<tspan x="20" y="362">         i;!|jtf`,,';^j!^!!jjifkfj;^!.:rMfr;!lj!!`m!.`',;`|k</tspan>
+<tspan x="20" y="373">        N%`.`^jM!.,;``fkkHkkNMHmmfkHk,`trl``lri!'|@r.;^:,:',</tspan>
+<tspan x="20" y="384">        !i%^,',!t`:,lljtkmMkMMMMkffmi.^!li^|j!'.`H%m.:`;..`^</tspan>
+<tspan x="20" y="395">         N@%,.::`^:'^!lillijj!|rltrl^,^|i^!!^;.`kMMH!,:....kr</tspan>
+<tspan x="20" y="406">        !% k;;,,.;;`|``^!^'!||itr!|l|^i^^^`';.^kmmmHt...:.^N@k</tspan>
+<tspan x="20" y="417">        `|km^`,....`^!!|!rjltrrri|kl|^^''';,.ifkkmmMk!i;.:kmmNM</tspan>
+<tspan x="20" y="428">        '::ri;^^'`,.:|^^jjrrlltjijl!^;:':,.;iftfkmmmft%i;k%MMfMM</tspan>
+<tspan x="20" y="439">         fr`.:!^^i'!:,:`i^!`!!`!|^`';:,.:'!lttfkMmmktHm'fHkmNkmH</tspan>
+<tspan x="20" y="450">         ffr!!,;i|rj|!:,::':;;`':::,.,:`|jlrfkkmkmkfmN|l%MmmmkmN</tspan>
+<tspan x="20" y="461">        mkmmMMmmtl!:.jj`;,,.,.....,:`!|jjrtkkkkkkkkkHt!NNNNNkfM%</tspan>
+<tspan x="20" y="472">        NNMHM%NM|`'..:li|!^`'';'`^!ijjrrtffffkkkkkkMM^H@NNNHMH%H</tspan>
+<tspan x="20" y="483">        HMkkH%r|i!`':,`r!|!!!||iijjjlrrrttttffffkfmH`rH%NNNMHNNM</tspan>
+<tspan x="20" y="494">        %H%Mmllft^!!':.ji!!!!!!ijiijjjllttttftfffkkjftmfm%Hm%Nmm</tspan>
+<tspan x="20" y="505">        %N%MMkktjl|!;:,^i|||!|!!||iiijlrtttrtffkkfiMfmHkkkfHNtmk</tspan>
+<tspan x="20" y="516">        NHHHtlkjrkfN|;:^|!!||||iiiijiillrrttffkkfrmft%kMMtk%lmMH</tspan>
 </text>
 <text fill="#1d1d1b">
 <tspan x="412" y="30" class="h">rajesh@chalasani</tspan><tspan class="d"> ---------------------------------------</tspan>

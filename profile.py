@@ -12,8 +12,9 @@ from xml.sax.saxutils import escape
 
 USER = "rchalasani93"
 CAREER_START = dt.date(2018, 6, 1)  # first developer role (OUBT, Jun 2018)
-WIDTH, HEIGHT = 985, 500
+WIDTH, HEIGHT = 985, 530
 LINE = 20
+ART_FONT, ART_LINE = 9.6, 11  # small type so the portrait has more detail
 INFO_X = 412
 INFO_CHARS = 56  # characters per info line, dots fill the gap
 
@@ -162,11 +163,11 @@ def render(theme, art_lines, rows):
         "</style>",
         '<rect x="0.5" y="0.5" width="{}" height="{}" rx="6" fill="{}" stroke="{}"/>'.format(
             WIDTH - 1, HEIGHT - 1, t["bg"], t["border"]),
-        '<text fill="{}">'.format(t["art"]),
+        '<text fill="{}" font-size="{}">'.format(t["art"], ART_FONT),
     ]
-    top = 30 + max(0, (len(rows) - len(art_lines)) * LINE // 2)
+    top = (HEIGHT - len(art_lines) * ART_LINE) // 2 + ART_LINE - 2
     for i, line in enumerate(art_lines):
-        out.append('<tspan x="16" y="{}">{}</tspan>'.format(top + i * LINE, escape(line)))
+        out.append('<tspan x="20" y="{}">{}</tspan>'.format(top + i * ART_LINE, escape(line)))
     out.append("</text>")
 
     out.append('<text fill="{}">'.format(t["text"]))
