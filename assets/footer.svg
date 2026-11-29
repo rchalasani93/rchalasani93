@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none" role="img" aria-label="">
+<g transform="matrix(1 0 0 -1 0 120)">
+<path d="M0,0 H1200 V58 C1010,110 820,22 600,62 C390,100 190,36 0,78 Z" fill="#b07d22" opacity="0.55"/>
+<path d="M0,0 H1200 V40 C980,96 800,8 590,48 C380,88 170,18 0,60 Z" fill="#e0a73f"/>
+</g>
+</svg>

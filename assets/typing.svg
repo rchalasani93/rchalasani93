@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 54" width="620" height="54" role="img" aria-label="Hi, I'm Rajesh Chalasani / Java Full Stack Developer / Spring Boot · Angular · AWS / 8+ years building web apps">
+<defs>
+<clipPath id="c0"><rect x="122.8" y="0" width="0" height="54"><animate attributeName="width" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.0952;0.1905;0.2321;1.0" values="0;374.4;374.4;0;0"/></rect></clipPath>
+<clipPath id="c1"><rect x="115.0" y="0" width="0" height="54"><animate attributeName="width" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.25;0.3452;0.4405;0.4821;1.0" values="0;0;390.0;390.0;0;0"/></rect></clipPath>
+<clipPath id="c2"><rect x="99.4" y="0" width="0" height="54"><animate attributeName="width" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.5;0.5952;0.6905;0.7321;1.0" values="0;0;421.2;421.2;0;0"/></rect></clipPath>
+<clipPath id="c3"><rect x="107.2" y="0" width="0" height="54"><animate attributeName="width" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.75;0.8452;0.9405;0.9821;1.0" values="0;0;405.6;405.6;0;0"/></rect></clipPath>
+</defs>
+<g font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="26" fill="#e0a73f">
+<text x="122.8" y="36" textLength="374.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Hi, I'm Rajesh Chalasani</text>
+<rect y="12" width="3" height="30" fill="#e0a73f" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.0952;0.1905;0.2321;1.0" values="122.8;497.2;497.2;122.8;122.8"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2321;1" values="1;0;0"/></rect>
+<text x="115.0" y="36" textLength="390.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">Java Full Stack Developer</text>
+<rect y="12" width="3" height="30" fill="#e0a73f" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.25;0.3452;0.4405;0.4821;1.0" values="115.0;115.0;505.0;505.0;115.0;115.0"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.4821;1" values="0;1;0;0"/></rect>
+<text x="99.4" y="36" textLength="421.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Spring Boot · Angular · AWS</text>
+<rect y="12" width="3" height="30" fill="#e0a73f" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.5;0.5952;0.6905;0.7321;1.0" values="99.4;99.4;520.6;520.6;99.4;99.4"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.7321;1" values="0;1;0;0"/></rect>
+<text x="107.2" y="36" textLength="405.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c3)">8+ years building web apps</text>
+<rect y="12" width="3" height="30" fill="#e0a73f" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0.0;0.75;0.8452;0.9405;0.9821;1.0" values="107.2;107.2;512.8;512.8;107.2;107.2"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;0.9821;1" values="0;1;0;0"/></rect>
+</g>
+</svg>
