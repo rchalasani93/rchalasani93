@@ -43,6 +43,7 @@
 
 ### Connect with me
 <a href="https://rchalasani93.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-121416?style=for-the-badge&logo=githubpages&logoColor=e0a73f" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/rajesh-chalasani-26a86a252/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/rchalasani93"><img src="https://img.shields.io/badge/GitHub-121416?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 ### Hiring?

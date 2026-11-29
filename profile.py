@@ -44,6 +44,7 @@ def info_rows(stats, today):
         None,
         "Contact",
         ("Portfolio", "rchalasani93.github.io/portfolio"),
+        ("LinkedIn", "in/rajesh-chalasani-26a86a252"),
         ("GitHub", "github.com/" + USER),
         None,
         "GitHub Stats",
