@@ -55,7 +55,7 @@ text, tspan { white-space: pre; } .k { fill: #e0a73f; } .v { fill: #d8d2c4; } .d
 <text fill="#ebe6dc">
 <tspan x="412" y="30" class="h">rajesh@chalasani</tspan><tspan class="d"> ---------------------------------------</tspan>
 <tspan x="412" y="50" class="d">. </tspan><tspan class="k">OS</tspan><tspan class="d">: .............................. </tspan><tspan class="v">Windows, Linux (WSL)</tspan>
-<tspan x="412" y="70" class="d">. </tspan><tspan class="k">Uptime</tspan><tspan class="d">: ..................... </tspan><tspan class="v">8 years, 6 months, 7 days</tspan>
+<tspan x="412" y="70" class="d">. </tspan><tspan class="k">Uptime</tspan><tspan class="d">: ..................... </tspan><tspan class="v">8 years, 6 months, 9 days</tspan>
 <tspan x="412" y="90" class="d">. </tspan><tspan class="k">Host</tspan><tspan class="d">: ............................................. </tspan><tspan class="v">CGI</tspan>
 <tspan x="412" y="110" class="d">. </tspan><tspan class="k">Kernel</tspan><tspan class="d">: ..................... </tspan><tspan class="v">Java Full Stack Developer</tspan>
 <tspan x="412" y="130" class="d">. </tspan><tspan class="k">IDE</tspan><tspan class="d">: .......................................... </tspan><tspan class="v">Eclipse</tspan>
